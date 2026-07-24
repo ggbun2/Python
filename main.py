@@ -49,7 +49,7 @@
 #     print(i)
 
 
-def max_min_len(citys):
+#def max_min_len(citys):
     # input: list(citys)
     # output: int(max), int(min)
     # functions:
@@ -59,59 +59,128 @@ def max_min_len(citys):
     #   * 리턴한다.
     # print(citys)
     #
-    result = []
-    for i in citys:
-    #     print(i, len(i))
-        result.append(len(i))
-    # #print(result)
-    maxn = max(result)
-    minn = min(result)
-    # #print(maxnum, minnum)
-    #
-    return maxn, minn
-
-def long_short_cities(maxn, minn, citys):
-    # input: int(maxn), int(minn), list(citys)
-    # output: list(longcity), list(shortcity)
-    # functions:
-    #print(maxn, minn, citys)
-    longcity = []
-    shortcity = []
-    for i in citys:
-        # print(i, len(i))
-        if len(i) == maxn:
-            longcity.append(i)
-        elif len(i) == minn:
-            shortcity.append(i)
-    #print(longcity, shortcity)
-    return longcity, shortcity
-
-def outputform(lcity, scity):
-    # input: list(lcity), list(scity)
-    # output: 최종출력폼
-    # functions:
-    print(lcity, scity)
-    print(f"Long Name City : {', '.join(lcity)}")
-    print(f"Short Name City: {', '.join(scity)}")
-
-def main():
-    cities = ['seoul', 'daejeon', 'kimpo', 'suncheon', 'pusan']
-    # 1) 글자수 큰값, 작은값 찾기
-    # temp = [5, 7, 5, 8, 5]
-    maxnum, minnum = max_min_len(cities)
-    print(maxnum, minnum)
+#     result = []
+#     for i in citys:
+#     #     print(i, len(i))
+#         result.append(len(i))
+#     # #print(result)
+#     maxn = max(result)
+#     minn = min(result)
+#     # #print(maxnum, minnum)
+#     #
+#     return maxn, minn
+#
+# def long_short_cities(maxn, minn, citys):
+#     # input: int(maxn), int(minn), list(citys)
+#     # output: list(longcity), list(shortcity)
+#     # functions:
+#     #print(maxn, minn, citys)
+#     longcity = []
+#     shortcity = []
+#     for i in citys:
+#         # print(i, len(i))
+#         if len(i) == maxn:
+#             longcity.append(i)
+#         elif len(i) == minn:
+#             shortcity.append(i)
+#     #print(longcity, shortcity)
+#     return longcity, shortcity
+#
+# def outputform(lcity, scity):
+#     # input: list(lcity), list(scity)
+#     # output: 최종출력폼
+#     # functions:
+#     print(lcity, scity)
+#     print(f"Long Name City : {', '.join(lcity)}")
+#     print(f"Short Name City: {', '.join(scity)}")
+#
+# def main():
+#     cities = ['seoul', 'daejeon', 'kimpo', 'suncheon', 'pusan']
+#     # 1) 글자수 큰값, 작은값 찾기
+#     # temp = [5, 7, 5, 8, 5]
+#     maxnum, minnum = max_min_len(cities)
+#     print(maxnum, minnum)
 
     # 2) Short, long cities
-    longlist, shortlist = long_short_cities(maxnum, minnum, cities)
+    # longlist, shortlist = long_short_cities(maxnum, minnum, cities)
     # print(longlist, shortlist)
 
     # 3) output format 맞추기
-    outputform(longlist, shortlist)
-if __name__ == '__main__':
-    main()
+#     outputform(longlist, shortlist)
+# if __name__ == '__main__':
+#     main()
 
 # import math
 # print(math.pi)
 
 # import calendar
 # calendar.prmonth(2026, 8)
+
+# fd = open('t.txt', 'w')
+# fd.write('hello world')
+# fd.close()
+#
+# fd = open('t.txt', 'a')
+# for i in range(1,11):
+#     #print(i)
+#     data=  f"{i}번째 줄\n"
+#     fd.write(data)
+# fd.close()
+
+#--------------------------------------------
+# content = """Hello! Welcome to demofile.txt
+# This file is for testing purposes.
+# Good Luck!"""
+#
+# file = 't.txt'
+# fd = open(file, 'w')
+# fd.write(content)
+# fd.close()
+#
+# print(open(file).read())
+# print("--------------------------------------")
+
+# fd = open(file)
+# # while True:
+# #     line =fd.readline()
+# #     if not line:
+# #         break
+# #     print(line.rstrip())
+# print(fd.read())
+# fd.close()
+
+# import os
+# os.remove(file)
+
+# class Singer:
+#
+#     def sing(self):
+#         return "lalala~~"
+#
+#
+# k = Singer()
+# print(k.sing())
+#
+# p = Singer()
+# print(p.sing())
+
+
+# class Myclass:
+#     x = 5
+# p1 =Myclass
+# print(p1.x)
+
+class Person:
+    #name =''
+    #age = ''
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def myfun(self):
+        print(f"Hello my name is {self.name}")
+        print(f"I'm {self.age} years old.")
+
+p1 = Person('John', age = 28)
+print(p1.name, p1.age)
+p1.myfun()
